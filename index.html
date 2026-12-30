@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BehtarFasal — Crop Recommendation</title>
+<meta name="description" content="BehtarFasal, a smart farming project: crop recommendations from soil, season, water and climate inputs.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <p class="eyebrow">BehtarFasal · Smart Farming</p>
+  <h1>Which crop fits your land this season?</h1>
+  <p class="lead">Answer four questions about your field and get ranked crop recommendations with the reason behind each one. Built for Pakistani farming conditions: Rabi and Kharif seasons, canal and tube-well water, loam to sandy soils.</p>
+</header>
+
+<main class="layout">
+  <section class="card">
+    <h2>Your field</h2>
+    <label>Soil type
+      <select id="soil">
+        <option value="loam">Loam</option>
+        <option value="clay">Clay</option>
+        <option value="sandy">Sandy</option>
+        <option value="silt">Silt / riverine</option>
+      </select>
+    </label>
+    <label>Season
+      <select id="season">
+        <option value="rabi">Rabi (winter sowing)</option>
+        <option value="kharif">Kharif (summer sowing)</option>
+      </select>
+    </label>
+    <label>Water availability
+      <select id="water">
+        <option value="high">Plenty (canal + tube-well)</option>
+        <option value="medium" selected>Medium (tube-well)</option>
+        <option value="low">Low (mostly rain)</option>
+      </select>
+    </label>
+    <label>Average temperature (°C)<input id="temp" type="number" min="0" max="50" value="22"></label>
+    <label>Rainfall this season (mm)<input id="rain" type="number" min="0" max="2000" value="250"></label>
+    <button class="btn" id="recommendBtn">Recommend crops</button>
+    <p class="note">How it works: recommendations use transparent scoring rules, so every result can be explained in plain language.</p>
+  </section>
+
+  <section class="card">
+    <h2>Recommendations</h2>
+    <div id="results"><p class="note">Press “Recommend crops” to see ranked matches for your field.</p></div>
+  </section>
+</main>
+<footer>Built by <a href="https://github.com/whoisumair">Umair Saeed</a> · BehtarFasal smart farming project</footer>
+<script src="app.js"></script>
+</body>
+</html>
