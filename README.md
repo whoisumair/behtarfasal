@@ -1,3 +1,5 @@
+![BehtarFasal](thumbnail.svg)
+
 # BehtarFasal — Crop Recommendation
 
 **Live:** https://whoisumair.github.io/behtarfasal/
